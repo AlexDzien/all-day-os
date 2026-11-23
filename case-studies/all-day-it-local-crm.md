@@ -19,4 +19,4 @@ Interfejs React i TypeScript komunikuje się z Express przez JSON. SQLite przech
 
 Weryfikacja objęła budowę aplikacji, testy logiki sprzedażowej i próbę utworzenia klienta przez lokalne API z zapisem w SQLite. Instalacja demonstracyjna rozpoczyna pracę z pustą bazą.
 
-[Wróć do spisu studiów przypadków](README.md).
+[Kod aplikacji i instrukcja uruchomienia](https://github.com/AlexDzien/all-day-it-local-crm). [Wróć do spisu studiów przypadków](README.md).

@@ -9,7 +9,9 @@ I build business automation and full-stack tools for sales, marketing, and opera
 | Projekt | Co pokazuje | Zakres publiczny |
 | --- | --- | --- |
 | [All Day OS](https://github.com/AlexDzien/all-day-os) | CRM/ERP od klienta, przez ofertę i zamówienie, do faktury i płatności | Aplikacja na fikcyjnych danych, testy, [demo w przeglądarce](https://demo.alldayit.pl/) |
+| [All Day IT Local CRM](https://github.com/AlexDzien/all-day-it-local-crm) | Klienci, planowanie oddzwaniania, zadania i monitoring przetargów | Lokalna aplikacja React, Express i SQLite, instrukcja uruchomienia i testy |
 | [Infinity Tenders](https://github.com/AlexDzien/infinity-tenders) | BZP/TED, dowody źródłowe, kwalifikacja postępowania i ranking ofert | Studium przypadku, moduł rankingu i test |
+| [GrantRadar](https://github.com/AlexDzien/grant-radar) | Monitoring grantów, filtrowanie projektów i kwalifikacja rekordów | Aplikacja z lokalną bazą Cloudflare D1, migracją i fikcyjnymi danymi |
 | [Procurement Studio & CRM](https://github.com/AlexDzien/procurement-studio-crm) | OCR i analiza dokumentacji z przekazaniem wyników do CRM | Studium przypadku, obliczenia oferty i testy |
 | [SalesPilot](https://github.com/AlexDzien/salespilot-outreach) | Research ofert, wielojęzyczne szkice, kolejka i obsługa odpowiedzi | Studium przypadku, moduły języka i odpowiedzi MIME oraz testy |
 | [Mailing wielu marek](https://github.com/AlexDzien/multi-brand-email-automation) | Podział kampanii, ślad źródłowy i obsługa wypisów | Studium przypadku, kod odczytu kontaktów i testy |
