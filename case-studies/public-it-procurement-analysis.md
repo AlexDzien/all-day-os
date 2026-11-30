@@ -21,4 +21,4 @@ Publiczne API BZP, JavaScript, JSON, CSV i raport Excel.
 
 Liczby pochodzą z zapisanego raportu analizy. Zakres nie obejmuje całego TED i nie uzupełnia cen z dokumentów spoza BZP. Publiczne repozytorium opisuje metodę i zagregowane wyniki.
 
-[Wróć do spisu studiów przypadków](README.md).
+[Metodyka i tabela zagregowanych wyników](https://github.com/AlexDzien/public-it-procurement-analysis). [Wróć do spisu studiów przypadków](README.md).

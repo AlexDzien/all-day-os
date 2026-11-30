@@ -21,4 +21,4 @@ Python, Google Drive, Meta Graph API, rejestr stanu i czas Europe/Warsaw.
 
 Logikę wyboru wolnych terminów sprawdzono offline na fikcyjnym kalendarzu, w tym w wariancie z wyjątkiem i limitem kolejki.
 
-[Wróć do spisu studiów przypadków](README.md).
+[Kod harmonogramu i instrukcja testów](https://github.com/AlexDzien/drive-to-social-scheduler). [Wróć do spisu studiów przypadków](README.md).

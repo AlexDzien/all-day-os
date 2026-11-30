@@ -21,4 +21,4 @@ HTML, CSS i JavaScript, bez serwera aplikacyjnego.
 
 W lokalnym prototypie sprawdzono składnię JavaScript i odwołania do lokalnych zasobów na 30 stronach. Sklep symuluje koszyk i wycenę.
 
-[Wróć do spisu studiów przypadków](README.md).
+[Kod prototypu i instrukcja uruchomienia](https://github.com/AlexDzien/layerlab-3d-print-store). [Wróć do spisu studiów przypadków](README.md).
