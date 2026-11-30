@@ -4,9 +4,17 @@ A self-contained CRM and ERP demo with a React frontend, FastAPI backend, and pe
 
 [Otwórz publiczne demo](https://demo.alldayit.pl/)
 
-![Pulpit z przykładowymi danymi](demo/ui/public/assets/guide/01-overview.png)
-
 All Day OS pokazuje, jak mały zespół może przejść od zapytania do rozliczenia w jednej aplikacji. Każdy z trzech scenariuszy — usługi, dystrybucja lub realizacja projektów — ma powiązane dane demonstracyjne.
+
+## Zrzuty ekranu
+
+**Pulpit** łączy klientów, sprzedaż i zadania. Po prawej widać powiązane etapy od pierwszego kontaktu do płatności.
+
+![Pulpit All Day OS z etapami Klient, Oferta, Realizacja i Płatność](docs/images/all-day-os-dashboard.png)
+
+**Oferty** pokazują wartość sprzedaży, statusy i przejścia do powiązanych dokumentów. Firmy i kwoty na zrzutach są fikcyjne.
+
+![Lista ofert All Day OS z podsumowaniem wartości, statusem i filtrami](docs/images/all-day-os-offers.png)
 
 ## Przejdź proces na przykładzie
 

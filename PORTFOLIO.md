@@ -4,6 +4,8 @@ Tworzę aplikacje i automatyzacje dla sprzedaży, marketingu i operacji. Łącz�
 
 I build business automation and full-stack tools for sales, marketing, and operations. The projects below combine APIs, operational rules, and interfaces that make results and exceptions traceable.
 
+[Zobacz galerię aplikacji na profilu GitHub](https://github.com/AlexDzien#podgląd-aplikacji).
+
 ## Projekty
 
 | Projekt | Co pokazuje | Zakres publiczny |
