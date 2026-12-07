@@ -21,4 +21,4 @@ Python, DOCX, skład PDF, rendering stron i raporty kontroli.
 
 Studium łączy potwierdzone przykłady generowania dokumentacji ofertowej, edycji umów oraz wypełniania formularzy naboru. Dane dokumentów i treści stron umów pozostają w materiałach roboczych.
 
-[Wróć do spisu studiów przypadków](README.md).
+[Zobacz repozytorium projektu](https://github.com/AlexDzien/document-workflow-automation). [Wróć do spisu studiów przypadków](README.md).

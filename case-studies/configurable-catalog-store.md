@@ -21,4 +21,4 @@ Node.js, JavaScript, HTML, CSS i PHP.
 
 Opis wersji testowej. Zakres publiczny obejmuje architekturę katalogu i checkoutu bez danych handlowych ani materiałów producentów.
 
-[Wróć do spisu studiów przypadków](README.md).
+[Zobacz repozytorium i schemat procesu](https://github.com/AlexDzien/configurable-catalog-store). [Wróć do spisu studiów przypadków](README.md).

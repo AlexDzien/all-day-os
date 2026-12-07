@@ -25,6 +25,8 @@ I build business automation and full-stack tools for sales, marketing, and opera
 | [Generator raportów](https://github.com/AlexDzien/desktop-report-generator) | Lokalna aplikacja Tauri do przygotowania i wydruku raportów Google Ads | Kod aplikacji i instrukcja uruchomienia |
 | [Flicksy](https://github.com/AlexDzien/flicksy-recommendation-engine) | Wyjaśnialne rekomendacje z ocen, tierlisty i historii zwiastunów | Kod silnika i testy |
 | [LayerLab](https://github.com/AlexDzien/layerlab-3d-print-store) | Wielojęzyczny katalog druku 3D, koszyk i kalkulator wyceny | Kod prototypu i instrukcja uruchomienia |
+| [Sklep z konfiguratorem frontów](https://github.com/AlexDzien/configurable-catalog-store) | Wielojęzyczny katalog, fronty na wymiar i dwa przebiegi koszyka | Studium przypadku prototypu |
+| [Automatyzacja dokumentów](https://github.com/AlexDzien/document-workflow-automation) | Generowanie DOCX i PDF z szablonów oraz kontrola zmian i układu | Studium przypadku procesu dokumentowego |
 
 **Technologie:** Python, FastAPI, TypeScript, React, Node.js, SQLite, REST, WebSocket, n8n, WordPress, Meta, SMTP/IMAP i integracje modeli AI.
 
