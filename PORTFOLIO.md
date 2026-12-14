@@ -27,6 +27,8 @@ I build business automation and full-stack tools for sales, marketing, and opera
 | [LayerLab](https://github.com/AlexDzien/layerlab-3d-print-store) | Wielojęzyczny katalog druku 3D, koszyk i kalkulator wyceny | Kod prototypu i instrukcja uruchomienia |
 | [Sklep z konfiguratorem frontów](https://github.com/AlexDzien/configurable-catalog-store) | Wielojęzyczny katalog, fronty na wymiar i dwa przebiegi koszyka | Studium przypadku prototypu |
 | [Automatyzacja dokumentów](https://github.com/AlexDzien/document-workflow-automation) | Generowanie DOCX i PDF z szablonów oraz kontrola zmian i układu | Studium przypadku procesu dokumentowego |
+| [Kalkulator nawierzchni](https://github.com/AlexDzien/surface-material-estimator) | Dobór systemu, oszacowanie zużycia materiału i zapytanie o wycenę | Studium przypadku prototypu |
+| [Prototypy CRM](https://github.com/AlexDzien/service-crm-prototypes) | Rozwój od statycznych widoków do aplikacji PHP z danymi klientów i szans sprzedaży | Studium przypadku i schemat SQL |
 
 **Technologie:** Python, FastAPI, TypeScript, React, Node.js, SQLite, REST, WebSocket, n8n, WordPress, Meta, SMTP/IMAP i integracje modeli AI.
 

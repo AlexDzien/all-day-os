@@ -21,4 +21,4 @@ HTML, CSS, JavaScript, PHP, SQL i TypeScript.
 
 Schemat SQL wiąże rekordy klientów i szans sprzedażowych. Statyczne widoki i szkielet monorepo dokumentują wcześniejsze etapy prototypowania.
 
-[Wróć do spisu studiów przypadków](README.md).
+[Zobacz repozytorium i schemat SQL](https://github.com/AlexDzien/service-crm-prototypes). [Wróć do spisu studiów przypadków](README.md).

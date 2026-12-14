@@ -21,4 +21,4 @@ HTML, CSS, JavaScript i dane konfiguracyjne.
 
 Publiczny opis przedstawia przepływ oraz typy danych wejściowych na poziomie architektury.
 
-[Wróć do spisu studiów przypadków](README.md).
+[Zobacz repozytorium projektu](https://github.com/AlexDzien/surface-material-estimator). [Wróć do spisu studiów przypadków](README.md).
