@@ -21,4 +21,4 @@ PHP, WordPress, JavaScript, HTML i CSS.
 
 Publiczne studium przypadku opisuje kod wtyczki i jej rolę w przepływie pozyskania zapytania.
 
-[Wróć do spisu studiów przypadków](README.md).
+[Zobacz repozytorium i schemat procesu](https://github.com/AlexDzien/wordpress-landing-performance). [Wróć do spisu studiów przypadków](README.md).

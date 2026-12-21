@@ -21,4 +21,4 @@ PHP, SQLite, HTML renderowany po stronie serwera, JavaScript i lokalne fonty.
 
 Każdy przypadek dotyczy odrębnego wariantu katalogu. Publiczny opis nie zawiera danych paneli ani rekordów handlowych.
 
-[Wróć do spisu studiów przypadków](README.md).
+[Zobacz repozytorium projektu](https://github.com/AlexDzien/property-web-platforms). [Wróć do spisu studiów przypadków](README.md).

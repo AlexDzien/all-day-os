@@ -29,6 +29,8 @@ I build business automation and full-stack tools for sales, marketing, and opera
 | [Automatyzacja dokumentów](https://github.com/AlexDzien/document-workflow-automation) | Generowanie DOCX i PDF z szablonów oraz kontrola zmian i układu | Studium przypadku procesu dokumentowego |
 | [Kalkulator nawierzchni](https://github.com/AlexDzien/surface-material-estimator) | Dobór systemu, oszacowanie zużycia materiału i zapytanie o wycenę | Studium przypadku prototypu |
 | [Prototypy CRM](https://github.com/AlexDzien/service-crm-prototypes) | Rozwój od statycznych widoków do aplikacji PHP z danymi klientów i szans sprzedaży | Studium przypadku i schemat SQL |
+| [WordPress — landing i wydajność](https://github.com/AlexDzien/wordpress-landing-performance) | Landing kampanii, formularz wyceny i poprawki techniczne | Studium przypadku wtyczki i schemat procesu |
+| [Serwisy inwestycji mieszkaniowych](https://github.com/AlexDzien/property-web-platforms) | Katalog lokali, wyszukiwanie i panele administracyjne PHP/SQLite | Studia przypadków czterech serwisów |
 
 **Technologie:** Python, FastAPI, TypeScript, React, Node.js, SQLite, REST, WebSocket, n8n, WordPress, Meta, SMTP/IMAP i integracje modeli AI.
 
